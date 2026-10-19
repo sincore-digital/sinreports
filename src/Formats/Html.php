@@ -85,6 +85,16 @@ class Html implements FormatInterface
 			$this->smarty->registerPlugin("modifier", $value, $value);
 		}
 
+		// assina as configurações da pagina
+		$this->smarty->assign("sin_page_config", [
+				'margin_top' => $config['margin-top']??"7mm",
+				'margin_right' => $config['margin-right']??"7mm",
+				'margin_bottom' => $config['margin-bottom']??"7mm",
+				'margin_left' => $config['margin-left']??"7mm",
+				'size' => $config['page-size']??"A4",
+				'orientation' => $config['page-orientation']??"portrait",
+			]);
+
 		// assina o helper
 		$this->smarty->assign("helpers", new \SiNReports\TemplateHelper());
 

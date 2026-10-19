@@ -4,8 +4,8 @@
 
 		<style>
 			@page {
-				size: A4;
-				margin: 1cm;
+				size: {$sin_page_config['size']} {$sin_page_config['orientation']};
+				margin: {$sin_page_config['margin_top']} {$sin_page_config['margin_right']} {$sin_page_config['margin_bottom']} {$sin_page_config['margin_left']};
 			}
 
 			/* reset */
