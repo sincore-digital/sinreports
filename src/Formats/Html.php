@@ -383,7 +383,7 @@ class Html implements FormatInterface
 	 * @param array $config Configuração da coluna
 	 * @return string
 	 */
-	private function formatColumn(mixed $value, array $config): string
+	private function formatColumn(mixed $value, array $config): ?string
 	{
 		// se nao tem configuração da coluna, ja retorna o proprio valor
 		if(!$config) {
