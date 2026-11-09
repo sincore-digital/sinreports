@@ -128,7 +128,9 @@ class Xls implements FormatInterface
 							}
 
 							// formata o tipo data
-							$value = \PhpOffice\PhpSpreadsheet\Shared\Date::PHPToExcel(new \DateTime($value));
+							if(($value?:"") != "")  {
+								$value = \PhpOffice\PhpSpreadsheet\Shared\Date::PHPToExcel(new \DateTime($value));
+							}
 							$this->sheet->getActiveSheet()->getStyle($this->getCOlumnLetter($column_count) . "" . $line_count)->getNumberFormat()->setFormatCode($format);
 
 							
