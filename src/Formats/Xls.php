@@ -72,7 +72,7 @@ class Xls implements FormatInterface
 					$columnTitle = $columnConfig['title'];
 				}
 			}
-			
+
 			// escreve a coluna
 			$this->sheet->getActiveSheet()->setCellValue($this->getCOlumnLetter($column_count) . "1", $columnTitle);
 
@@ -220,6 +220,13 @@ class Xls implements FormatInterface
 	 */
 	private function getColumnLetter($count)
 	{
-		return chr(65 + $count);
+		$letter = "";
+		$count++;
+		while($count > 0) {
+			$modulo = ($count - 1) % 26;
+			$letter = chr(65 + $modulo) . $letter;
+			$count = (int)(($count - $modulo) / 26);
+		}
+		return $letter;
 	}
 }
