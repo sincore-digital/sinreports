@@ -185,7 +185,7 @@ class Pdf implements FormatInterface
 
 			$pdf = $page->pdf([
 				// 'landscape'           => true,             // default to false
-				// 'printBackground'     => true,             // default to false
+				'printBackground'     => TRUE,             // default to false
 				'displayHeaderFooter' => FALSE,             // default to false
 				'preferCSSPageSize'   => TRUE,             // default to false (reads parameters directly from @page)
 				// 'marginTop'           => 0.2755905512,              // defaults to ~0.4 (must be a float, value in inches)
