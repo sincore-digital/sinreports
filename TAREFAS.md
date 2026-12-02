@@ -21,6 +21,7 @@
 - [ ] fazer agrupamento (footer, header e repetir header) no XLS
 - [ ] esconder o header no XLS
 - [ ] se for usar o chrome, precisa assinar as margens para o tpl
+- [ ] ao usar o chrome, ele nao ta imprimindo tudo, quando tem muitas paginas. talvez seja um projeto no paged.js, mas precisa dar uma conferida
 - [x] se for usar o chrome, precisa passar o caminho dos arquivos de fonte , e documentar o font.conf
 - [x] se for usar o chrome, precisa passar o caminho do chrome caso tenha instalado no servidor e obrigar o caminho caso windows/mac
 - [ ] no dataset, configurar o orientation, no pdf nao ta ficando na horizontal
